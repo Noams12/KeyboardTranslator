@@ -3,12 +3,12 @@ def detect_language(text):
     english_count = 0
 
     for char in text:
-        if "א" <= char <= "ת":
+        if '\u0590' <= char <= '\u05FF':
             hebrew_count += 1
-        elif "a" <= char <= "z":
+        elif char.isalpha():
             english_count += 1
     if hebrew_count > english_count:
-        return "hebrew"
+        return "hebrew_to_english"
     else:
-        return "english"
+        return "english_to_hebrew"
 
