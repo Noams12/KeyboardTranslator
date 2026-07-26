@@ -15,8 +15,10 @@ def on_activate():
     paste_text()
     print("Paste done")
 
+def start_hotkey():
+    print("Starting hotkey listener")
 
-with keyboard.GlobalHotKeys({
-    '<cmd>+<shift>+t': on_activate
-}) as h:
-    h.join()
+    with keyboard.GlobalHotKeys({
+        '<cmd>+<shift>+t': on_activate
+    }) as h:
+        h.join()

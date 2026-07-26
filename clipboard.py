@@ -1,4 +1,6 @@
 import pyperclip
+import time
+
 
 def get_clipboard_text():
     return pyperclip.paste()
@@ -13,3 +15,4 @@ if __name__ == "__main__":
 
 
         print("Clipboard changed")
+
