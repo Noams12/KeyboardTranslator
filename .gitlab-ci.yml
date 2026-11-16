@@ -1,0 +1,17 @@
+stages:
+  - build
+
+variables:
+  IMAGE_TAG: :
+
+build_image:
+  stage: build
+  image: docker:latest
+  services:
+    - docker:dind
+  script:
+    - docker login -u  -p  
+    - docker build -t  .
+    - docker push 
+  only:
+    - main
